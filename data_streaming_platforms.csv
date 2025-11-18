@@ -1,0 +1,48 @@
+platform,region,business_model,estimated_MAU,assumed_ARPU_USD_per_year,estimated_annual_revenue_USD,ai_budget_low_0.5pct_USD,ai_budget_high_2pct_USD,funding_status,content_category,confidence
+MUBI,Global,SVOD,20000000,40,800000000,4000000,16000000,Existing,Art-house / curated cinema,Low
+CuriosityStream,Global,SVOD,2300000,30,69000000,345000,1380000,Public,Documentary,High
+Nebula,Global,SVOD,680000,12,8160000,40800,163200,Private,Creator-owned niche,Medium
+Kanopy,US/Canada,Institutional VOD,5000000,4,20000000,100000,400000,Nonprofit/Private,Library / Education,Low
+Plex,Global,Hybrid,17000000,5,85000000,425000,1700000,Private,Personal media + AVOD,Medium
+Tubi,Global,AVOD,100000000,4,400000000,2000000,8000000,Corporate,Free ad-supported,High
+Pluto TV,Global,FAST/AVOD,80000000,3,240000000,1200000,4800000,Corporate,FAST linear channels,High
+Roku Channel,US/Global,FAST/AVOD,65000000,3,195000000,975000,3900000,Corporate,Device-channel AVOD,High
+Shudder,Global,SVOD,1500000,30,45000000,225000,900000,Corporate,Horror niche,High
+Acorn TV,US/UK,SVOD,3000000,36,108000000,540000,2160000,Corporate,British TV niche,High
+BritBox,UK/Canada,SVOD,2600000,36,93600000,468000,1872000,Corporate,British TV,High
+Hayu,Global,SVOD,600000,24,14400000,72000,288000,Corporate,Reality TV,High
+Dailymotion,Global,AVOD,150000000,1.5,225000000,1125000,4500000,Private,Creator video platform,Medium
+FilmRise,Global,AVOD/FAST,5000000,3,15000000,75000,300000,Private,FAST/Classic films,Medium
+DistroTV,Global,FAST/AVOD,4000000,2,8000000,40000,160000,Private,FAST aggregator,Medium
+Xumo,US/Global,FAST/AVOD,30000000,2.5,75000000,375000,1500000,Corporate,FAST,High
+Freevee,US/Global,AVOD,25000000,3,75000000,375000,1500000,Corporate,Amazon AVOD,High
+Philo,US,Live+SVOD,1300000,350,455000000,2275000,9100000,Private,Live TV OTT (avg sub ARPU),Medium
+Viki,Global,Hybrid,10000000,6,60000000,300000,1200000,Corporate,Asian dramas,High
+Viu,Asia/Global,Hybrid,66400000,6,398400000,1992000,7968000,Corporate,Asian dramas,High
+Crunchyroll_regional,Asia/US,SVOD,4000000,30,120000000,600000,2400000,Corporate,Anime regional tier,High
+AsianCrush,US/Global,AVOD/SVOD,1500000,6,9000000,45000,180000,Private,Asian cinema,Medium
+Midnight Pulp,Global,AVOD,400000,4,1600000,8000,32000,Private,Cult horror/B-movies,Medium
+Revry,Global,SVOD/AVOD,500000,9,4500000,22500,90000,Private,LGBTQ+ content,Medium
+DocPlay,Australia,SVOD,300000,16,4800000,24000,96000,Private,Documentaries (AUS),Medium
+The Film Detective,US,AVOD,600000,5,3000000,15000,60000,Private,Classic films restoration,Medium
+Criterion Channel,US/Global,SVOD,500000,20,10000000,50000,200000,Private,Cinephile curated,Medium
+IndieFlix,Global,SVOD,350000,10,3500000,17500,70000,Private,Indie films,Medium
+Fandor,Global,SVOD,250000,12,3000000,15000,60000,Private,Independent films,Medium
+Popcornflix,US/Global,AVOD,2000000,2,4000000,20000,80000,Private,Free movies streaming,Medium
+Ovid.tv,Global,SVOD,200000,30,6000000,30000,120000,Private,Art-house/documentary,Medium
+,,,,,,,,,,
+Hoichoi,India/Global,SVOD,7000000,24,168000000,840000,3360000,Private,Bengali content,Medium
+Aha,India,SVOD,5000000,20,100000000,500000,2000000,Private,Telugu/Tamil content,Medium
+SunNXT,India,SVOD,10000000,18,180000000,900000,3600000,Corporate,South Indian languages,High
+ShemarooMe,India,SVOD/AVOD,3000000,12,36000000,180000,720000,Private,Bollywood library,Medium
+MX Player,India,AVOD/Hybrid,80000000,2,160000000,800000,3200000,Corporate,Free+ad+premium,High
+Eros Now,India/Global,SVOD/AVOD,25000000,6,150000000,750000,3000000,Corporate,Bollywood content,High
+ZEE5_regional,India/Global,Hybrid,45000000,8,360000000,1800000,7200000,Corporate,Regional + mainstream,High
+Voot,India,AVOD,30000000,3,90000000,450000,1800000,Corporate,Indian TV+on-demand,High
+JioCinema_small,India,AVOD/Live,20000000,1.5,30000000,150000,600000,Corporate,Telecom-backed streaming (tier),High
+Chorki,Bangladesh,SVOD,1000000,10,10000000,50000,200000,Private,Bangladeshi OTT,Medium
+ManoramaMAX,India (Kerala),SVOD,800000,8,6400000,32000,128000,Private,Malayalam regional,Medium
+NammaFlix,India (Karnataka),SVOD,500000,6,3000000,15000,60000,Private,Kannada regional,Medium
+Addatimes,India (Bengali),SVOD,400000,5,2000000,10000,40000,Private,Bengali regional,Medium
+Ullu,India,SVOD,1200000,10,12000000,60000,240000,Private,Adult/soap niche,Medium
+ShemarooPlus_small,India,SVOD,600000,6,3600000,18000,72000,Private,Regional library subset,Medium
