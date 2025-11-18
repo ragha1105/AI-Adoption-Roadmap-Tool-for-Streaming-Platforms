@@ -297,10 +297,15 @@ def show_about_section(knowledge_base):
         st.markdown("""
         This tool helps streaming platforms:
         
-        • **Plan** AI adoption strategies
-        • **Prioritize** initiatives by impact/effort
-        • **Visualize** implementation roadmaps
+        • **Plan** AI adoption strategies\\
+        • **Prioritize** initiatives by impact/effort\\
+        • **Visualize** implementation roadmaps\\
         • **Optimize** budget allocation
+
+        Training Data:
+
+        • Model is trained on a dataset of 50\\
+        • Initiatives are recommended based on the model's predictions
         """)
         training_info = knowledge_base.get("training_stats", {})
         if training_info:
