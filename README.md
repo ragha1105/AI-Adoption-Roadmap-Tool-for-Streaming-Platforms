@@ -210,6 +210,10 @@ OPENAI_API_KEY=your-api-key-here
 - Real-time collaboration features
 - Integration with project management tools
 
+## Deployed App
+Check out the live Streamlit app here: [AI Adoption Roadmap Tool for Streaming Platforms](https://ai-adoption-roadmap-tool-for-streaming-platforms-9gxnfeshmkdla.streamlit.app/)
+
+
 ---
 
 
